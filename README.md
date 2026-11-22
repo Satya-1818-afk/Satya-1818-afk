@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About Me
 
-Hey! I'm **Satyakam Mohanty** — a Computer Science undergraduate at **Silicon University**, passionate about software engineering, building products and solving real-world problems through technology.
+Hey! I'm **Satyakam Mohanty** — a Computer Science undergrad at **Silicon University**, passionate about software engineering, building products and solving real-world problems through technology.
 
 I enjoy working across the stack, from designing user-facing applications to developing backend systems and deploying them on cloud infrastructure.
 
