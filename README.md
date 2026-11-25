@@ -85,7 +85,7 @@ Deepening my knowledge of **Backend Engineering, System Design, Cloud Infrastruc
 
 🔗 [View Repository](https://github.com/Satya-1818-afk/react-vite-project)
 
-### 3. WanderLost — Full Stack Listing Application
+### 3. VanderLost — Full Stack Listing Application
 
 **Tech:** Node.js | Express.js | MongoDB | EJS | Bootstrap
 
